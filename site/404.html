@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>
+// Addresses ending in "/" (e.g. /team/) go to the page without it
+(function () {
+  var p = location.pathname.replace(/\/+$/, '');
+  if (p !== location.pathname && /^(\/fr)?\/(team|equipe|atl-capital|atl-impact|contact)$/.test(p)) location.replace(p + location.search + location.hash);
+})();
+</script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-YT2LQR9CGP"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-YT2LQR9CGP');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Page not found | ATL</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500&display=swap">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap">
+    <a class='brand' href='/'><img class="logo mark" src="/assets/atl-mark.jpg" alt="ATL, home" width="817" height="428"></a>
+    <nav aria-label="Main navigation"><ul class="tabs"><li><a href='/'>ATL</a></li><li><a href='/team'>Team</a></li><li><a href='/atl-capital'>ATL Capital</a></li><li><a href='/atl-impact'>ATL Impact</a></li><li><a href='/contact'>Contact</a></li><li class="lang"><a aria-label='English version' class='on' href='/' lang='en'>EN</a><a aria-label='Version française' href='/fr/' hreflang='fr' lang='fr'>FR</a></li></ul></nav>
+  </div>
+</header>
+<main id="main">
+<div class="wrap page-head">
+  <p class="caps">404</p>
+  <h1>Page not found</h1>
+  <p class="lead">This page does not exist. <a href="/">Back to the home page</a></p>
+  <p class="lead" lang="fr">Cette page n'existe pas. <a href="/fr/">Retour à l'accueil</a></p>
+</div>
+</main>
+<footer>
+  <div class="wrap">
+    <img class="logo mark" src="/assets/atl-mark.jpg" alt="" width="817" height="428">
+    <ul><li><a href='/'>ATL</a></li><li><a href='/team'>Team</a></li><li><a href='/atl-capital'>ATL Capital</a></li><li><a href='/atl-impact'>ATL Impact</a></li><li><a href='/contact'>Contact</a></li><li><a href="https://www.linkedin.com/company/atl-capital01/" target="_blank" rel="noopener">LinkedIn</a></li></ul>
+    <span class="caps" style="font-size:.66rem">© 2026 ATL</span>
+    <p class="legal">ATL Impact is a foundation hosted by the Fondation de France</p>
+  </div>
+</footer>
+
+<script>
+// Remember the visitor's EN / FR choice
+document.querySelectorAll('.lang a').forEach((a) => a.addEventListener('click', () => {
+  try { localStorage.lang = a.lang; } catch (e) {}
+}));
+</script>
+</body>
+</html>

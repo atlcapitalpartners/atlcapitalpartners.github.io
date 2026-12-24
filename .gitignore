@@ -1,0 +1,8 @@
+# Secrets
+.env
+.env.*
+
+# System
+.DS_Store
+__pycache__/
+*.zip
