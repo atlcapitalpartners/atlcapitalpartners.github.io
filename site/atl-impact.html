@@ -8,14 +8,6 @@
   if ((l || navigator.language || '').slice(0, 2) === 'fr') location.replace('/fr/atl-impact' + location.search + location.hash);
 })();
 </script>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-YT2LQR9CGP"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-YT2LQR9CGP');
-</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>ATL Impact | The ATL Foundation, Hosted by the Fondation de France</title>
@@ -175,5 +167,6 @@ document.querySelectorAll('.lang a').forEach((a) => a.addEventListener('click', 
   try { localStorage.lang = a.lang; } catch (e) {}
 }));
 </script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "47760dcf78d84a688c76aea721435ce5"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
